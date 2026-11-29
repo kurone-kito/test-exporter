@@ -28,6 +28,9 @@
     "prepare": "husky",
     "test": "pnpm run lint"
   },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  },
   "devDependencies": {
     "@biomejs/biome": "~2.5.15",
     "@commitlint/cli": "^21.3.0",

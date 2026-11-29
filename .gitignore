@@ -1,5 +1,5 @@
-# Created by https://www.toptal.com/developers/gitignore/api/linux,macos,node,vim,visualstudiocode,windows
-# Edit at https://www.toptal.com/developers/gitignore?templates=linux,macos,node,vim,visualstudiocode,windows
+# Created by https://www.toptal.com/developers/gitignore/api/linux,macos,node,spreadsheet,vim,visualstudiocode,windows
+# Edit at https://www.toptal.com/developers/gitignore?templates=linux,macos,node,spreadsheet,vim,visualstudiocode,windows
 
 ### Linux ###
 *~
@@ -189,6 +189,11 @@ public
 # SvelteKit build / generate output
 .svelte-kit
 
+### Spreadsheet ###
+*.xlr
+*.xls
+*.xlsx
+
 ### Vim ###
 # Swap
 [._]*.s[a-v][a-z]
@@ -254,9 +259,7 @@ $RECYCLE.BIN/
 # Windows shortcuts
 *.lnk
 
-# End of https://www.toptal.com/developers/gitignore/api/linux,macos,node,vim,visualstudiocode,windows
-
-### THE PROJECT SPECIFIES #################################################
+# End of https://www.toptal.com/developers/gitignore/api/linux,macos,node,spreadsheet,vim,visualstudiocode,windows
 
 ### AI Agents ###
 # Claude Code local config (settings.local.json, cache, etc.) stays

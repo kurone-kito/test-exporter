@@ -225,6 +225,9 @@ importers:
       '@kurone-kito/typescript-config':
         specifier: ^0.22.0
         version: 0.22.0(typescript@7.0.2)
+      '@types/node':
+        specifier: ^26.6.11
+        version: 26.6.11
       cspell:
         specifier: ^10.6.0
         version: 10.6.0

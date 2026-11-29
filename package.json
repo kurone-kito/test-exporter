@@ -17,6 +17,7 @@
   "files": [],
   "scripts": {
     "clean": "rimraf -g \"*.tgz\" \"*.tsbuildinfo\" node_modules/.cache",
+    "export": "node src/index.mts",
     "lint": "pnpm run --stream \"/lint:check:.+/\"",
     "lint:check:biome": "biome check",
     "lint:check:cspell": "cspell lint --show-suggestions .",
@@ -38,6 +39,7 @@
     "@kurone-kito/lint-staged-config": "^0.23.0",
     "@kurone-kito/markdownlint-config": "^0.23.0",
     "@kurone-kito/typescript-config": "^0.22.0",
+    "@types/node": "^26.6.11",
     "cspell": "^10.6.0",
     "husky": "^9.1.7",
     "lint-staged": "^17.6.3",
